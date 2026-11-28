@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quality Check Report · Legends Worldwide</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#FFC400;--ink:#111;--mute:#6b6b6b;--line:#ececec;--ok:#1f9d55;--warn:#e8a300}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:'DM Sans',Inter,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.wrap{max-width:760px;margin:0 auto;padding:28px 22px 40px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:18px;border-bottom:3px solid var(--gold)}
+header img{height:58px}
+.tag{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:11px;letter-spacing:.18em;text-transform:uppercase;background:#111;color:var(--gold);padding:8px 12px;border-radius:999px;white-space:nowrap}
+h1{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:28px;line-height:1.15;margin:26px 0 6px;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 22px;font-size:15px}
+.item{display:flex;gap:16px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:14px}
+.item img{width:84px;height:84px;object-fit:cover;border-radius:12px}
+.item .n{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:18px}
+.item .m{color:var(--mute);font-size:13px;margin-top:4px}
+h2{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:19px;margin:30px 0 12px}
+.res{border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.row{display:grid;grid-template-columns:200px 1fr;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line);align-items:center}
+.row:last-child{border-bottom:0}
+.row .k{color:var(--mute);font-size:14px}
+.row .v{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.dot{width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;flex:none}
+.ok{background:var(--ok)}.warn{background:var(--warn)}
+.note{background:#fafafa;border-left:4px solid var(--gold);border-radius:0 14px 14px 0;padding:16px 18px;margin-top:14px}
+.note .lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:700;margin-bottom:8px}
+.note ul{margin:6px 0 10px;padding-left:20px}.note li{margin:6px 0;line-height:1.45}
+.note p{margin:8px 0;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.grid.g4{grid-template-columns:repeat(4,1fr)}
+figure{margin:0}
+.ph img{width:100%;height:auto;border-radius:12px;display:block;border:1px solid var(--line)}
+.dmg img{border:2px solid var(--warn)}
+figcaption{font-size:12px;color:var(--mute);margin-top:6px;line-height:1.3}
+.verdict{margin-top:30px;background:#111;color:#fff;border-radius:18px;padding:20px 22px}
+.verdict .t{font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:18px;color:var(--gold);margin-bottom:6px}
+.verdict p{margin:6px 0;line-height:1.5;color:#e9e9e9}
+footer{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;color:var(--mute);font-size:12px}
+footer img{height:34px}
+@media(max-width:560px){.row{grid-template-columns:1fr;gap:6px}.grid.g4{grid-template-columns:repeat(2,1fr)}h1{font-size:24px}header img{height:44px}}
+@page{size:A4;margin:12mm}
+@media print{.wrap{padding:0}h2{break-after:avoid}.grid,.verdict,.res,.note{break-inside:avoid}}
+</style></head><body><div class="wrap">
+<header><img src="{{LOGO}}" alt="Legends Worldwide"><span class="tag">Quality Check</span></header>
+<h1>Your item has been inspected</h1>
+<p class="sub">Every piece ordered through Legends Worldwide goes through our Quality Check before it reaches you. Here are the results.</p>
+<div class="item"><img src="{{THUMB}}"><div><div class="n">Italy 1999/00 Match Issue Long Sleeve</div><div class="m">Goalkeeper shirt · Kappa GAYA · Size XL · Inspected 28 Nov 2026</div></div></div>
+
+<h2>Inspection result</h2>
+<div class="res">
+<div class="row"><div class="k">Authenticity</div><div class="v"><span class="dot ok">✓</span>Verified</div></div>
+<div class="row"><div class="k">Condition vs. description</div><div class="v"><span class="dot warn">!</span>Minor issues found</div></div>
+</div>
+<div class="note"><div class="lbl">Legends Quality Check notes</div>
+<p>The authenticity of this item has been verified. The inspection also recorded the following observations:</p>
+<ul>
+<li>The back number set shows some signs of aging, as described when the order was placed.</li>
+<li>Inspection for unexpected wear revealed more pilling (bobbling) than expected on the front of the shirt.</li>
+<li>The sleeve patch is slightly detached.</li>
+</ul>
+<p>Neither issue is considered severe damage, but both must be reported to you. Pilling is a common issue on some garments of this kind, although it is not ideal.</p>
+</div>
+
+<h2>Details found</h2>
+<div class="grid">{{DMG}}</div>
+
+<h2>Authenticity check</h2>
+<div class="grid g4">{{GEN}}</div>
+
+<div class="verdict"><div class="t">Authentic · minor issues reported</div>
+<p>The Legends Quality Check condition verification process is designed to detect any damage, ensuring top-condition, premium collectible pieces.</p><p>A full refund is guaranteed in the event of material discrepancies between the item as ordered and its condition as found upon inspection.</p></div>
+
+<footer><img src="{{LOGO}}" alt="Legends Worldwide"><span>Quality Check Report · Legends Worldwide®</span></footer>
+</div></body></html>
